@@ -1,0 +1,19 @@
+{
+  "name": "bryanwalden-aquarium",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "check": "astro check",
+    "preview": "astro preview",
+    "test:sim": "node scripts/verify-simulation.mjs"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@astrojs/check": "^0.9.4",
+    "astro": "^5.0.0",
+    "typescript": "^5.7.0"
+  }
+}

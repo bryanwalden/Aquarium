@@ -1,0 +1,22 @@
+---
+import AquariumTank from '../components/AquariumTank.astro';
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Abyssal Aquarium | bryanwalden.com"
+  description="Interactive 100% client-side procedural abyssal aquarium with seeded fish genomes, bioluminescence, electric defense, and predator-prey dynamics."
+  overlayHeader={true}
+>
+  <div class="aquarium-viewport">
+    <AquariumTank />
+  </div>
+</BaseLayout>
+
+<style>
+  .aquarium-viewport {
+    width: 100%;
+    height: 100dvh;
+    overflow: hidden;
+  }
+</style>

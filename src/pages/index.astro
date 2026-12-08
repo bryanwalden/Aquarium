@@ -1,0 +1,98 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="bryanwalden.com"
+  description="Personal site of Bryan Walden — featuring an interactive procedural abyssal aquarium."
+>
+  <section class="hero">
+    <div class="hero-card">
+      <p class="eyebrow">bryanwalden.com</p>
+      <h1>Procedural Abyssal Aquarium</h1>
+      <p class="subtitle">
+        A standalone, zero-dependency HTML5 Canvas simulation built with Astro and strict
+        TypeScript. Every creature grows from a deterministic seeded genome with procedural fins,
+        clipped markings, pulsed bioluminescence, electric defense, and emergent predator-prey
+        dynamics.
+      </p>
+      <div class="actions">
+        <a href="/aquarium" class="cta-primary">Enter the Aquarium</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .hero {
+    min-height: calc(100dvh - 58px);
+    display: grid;
+    place-items: center;
+    padding: 2rem 1.25rem;
+    background:
+      radial-gradient(circle at 50% 15%, rgba(28, 126, 174, 0.22) 0%, transparent 55%),
+      linear-gradient(180deg, #041326 0%, #02060f 100%);
+  }
+
+  .hero-card {
+    max-width: 640px;
+    padding: 2.25rem;
+    border-radius: 1.25rem;
+    border: 1px solid rgba(148, 224, 245, 0.16);
+    background: rgba(6, 16, 32, 0.72);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+  }
+
+  .eyebrow {
+    margin: 0 0 0.6rem;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 0.78rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #5eead4;
+  }
+
+  h1 {
+    margin: 0 0 1rem;
+    font-size: clamp(1.85rem, 4vw, 2.5rem);
+    line-height: 1.15;
+    color: #f0f9ff;
+  }
+
+  .subtitle {
+    margin: 0 0 1.75rem;
+    font-size: 1rem;
+    line-height: 1.65;
+    color: rgba(203, 228, 248, 0.84);
+  }
+
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+
+  .cta-primary {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.72rem 1.35rem;
+    border-radius: 9999px;
+    background: linear-gradient(135deg, #14b8a6, #0284c7);
+    color: #03111c;
+    font-weight: 600;
+    font-size: 0.92rem;
+    transition:
+      filter 0.16s ease,
+      transform 0.16s ease;
+  }
+
+  .cta-primary:hover {
+    filter: brightness(1.1);
+  }
+
+  .cta-primary:focus-visible {
+    outline: 2px solid #5eead4;
+    outline-offset: 3px;
+  }
+</style>
